@@ -196,39 +196,48 @@ table
 		object-fit: cover
 
 .logolabel
-	margin-top: 3em
+	margin: 0
+	padding-top: 1.4em
+	border-top: 1px solid var(--light)
+	font-size: 0.8em
+	text-transform: uppercase
+	letter-spacing: 0.12em
+
+	@media screen and (min-width: 900px)
+		display: flex
+		align-items: center
+		padding: 0 3em 0 0
+
+		&:nth-last-child(2)
+			border-bottom: 1px solid var(--light)
+
+.logos
+	@media screen and (min-width: 900px)
+		display: grid
+		grid-template-columns: max-content 1fr
 
 .logorow
-	display: flex
-	flex-wrap: wrap
-	align-items: center
-	gap: 1.5em 2.5em
-	margin: 1.5em 0 2em
+	padding: 0.3em 0 0.8em
+	font-size: 0.85em
+	text-wrap: balance
+
+	&:last-child
+		border-bottom: 1px solid var(--light)
+
+	@media screen and (min-width: 900px)
+		padding: 0.7em 0
+		border-top: 1px solid var(--light)
+
+	a
+		display: inline-block
+		vertical-align: middle
+		padding: 0.6em 2em 0.6em 0
 
 	img
-		max-height: 2.8em
+		height: 2.8em
 		width: auto
+		object-fit: contain
 		filter: grayscale(100%) brightness(1.1) opacity(0.7)
 
 		&:hover
 			filter: none
-
-	a.big img
-		height: 4em
-		max-height: 4em
-
-	a.small img
-		max-height: 2.5em
-
-	a.mid img
-		height: 3.4em
-		max-height: 3.4em
-
-	&.projects img
-		max-height: 3.4em
-
-	&.funded img
-		max-height: 4em
-
-	a.tall img
-		max-height: 6.5em
